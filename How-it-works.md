@@ -1,5 +1,3 @@
-# How it works
-
 IRIS-SOAR is split up into three main functions, alert fetching, alert processing and case processing.
 All three presented functions can be used independently from each other. E.g. you can use the alert collector to push alerts into the IRIS and then use your own alert processing scripts to process the alerts. Or you can use the alert collector and the alert processing but use your own case processing scripts. Or you can use all three functions together.
 
