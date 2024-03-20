@@ -124,7 +124,8 @@ Install the required python packages by running the following command:
 pip3 install -r requirements.txt
 ```
 
-Note: If you want to use the Elastic SIEM integration instead of the Wazuh indexer you have to edit the 'requirements.txt' file and remove the line 'elasticsearch==7.13.4' and uncomment the line 'elasticsearch' as described in the file. 
+### Note (for feature branch feature-wazuh-indexer-integration only):
+If you want to use the Elastic SIEM integration instead of the Wazuh indexer you have to edit the 'requirements.txt' file and remove the line 'elasticsearch==7.13.4' and uncomment the line 'elasticsearch' as described in the file. 
 
 
 ## 6. Start IRIS-SOAR
