@@ -117,7 +117,17 @@ export ELASTIC_PASSWORD=yourpassword
 ## 4. Edit Playbooks
 You can also edit the playbooks to your needs. You can find the playbooks in the 'alert_playbooks' and 'case_playbooks' folders. The playbooks are well documented and should be self-explanatory. For more information on how each playbook works please refer to the wiki page 'How it works' found here: https://github.com/maof97/IRIS-SOAR/wiki/How-it-works
 
-## 3. Start IRIS-SOAR
+
+## 5. Install Requirements
+Install the required python packages by running the following command:
+```
+pip3 install -r requirements.txt
+```
+
+Note: If you want to use the Elastic SIEM integration instead of the Wazuh indexer you have to edit the 'requirements.txt' file and remove the line 'elasticsearch==7.13.4' and uncomment the line 'elasticsearch' as described in the file. 
+
+
+## 6. Start IRIS-SOAR
 Starting and managing IRIS-SOAR exclusivly happens through the 'iris-soar.py' script file. DO NOT USE the 'isoar_daemon.py' script directly. The 'iris-soar.py' script will start the daemon script in the background and also provide a CLI to manage the daemon script. To start IRIS-SOAR run the following command:
 ```
 python3 iris-soar.py --start
